@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>FitPlus Zero - سوپر اپ ورزشی</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="css/main.css">
+    <meta name="theme-color" content="#0d0d1a">
+</head>
+<body>
+    <div id="app">
+        <!-- نوار کناری -->
+        <nav id="sidebar">
+            <div class="brand">
+                <span class="logo">🏋️</span>
+                <h1>FitPlus</h1>
+                <button id="themeToggle" aria-label="تغییر تم">🌙</button>
+            </div>
+            <ul class="nav-links">
+                <li data-page="dashboard" class="active">📊 داشبورد</li>
+                <li data-page="exercises">🏋️ حرکات</li>
+                <li data-page="workout">📅 برنامه</li>
+                <li data-page="progress">📈 پیشرفت</li>
+                <li data-page="nutrition">🥗 تغذیه</li>
+                <li data-page="coach">🤖 مربی</li>
+                <li data-page="anatomy">🦴 آناتومی</li>
+                <li data-page="calendar">🗓️ تقویم</li>
+                <li data-page="advanced-stats">📉 آمار پیشرفته</li>
+                <li data-page="settings">⚙️ تنظیمات</li>
+            </ul>
+            <div class="version">v0.3.0</div>
+        </nav>
+
+        <!-- محتوای اصلی -->
+        <main id="mainContent"></main>
+    </div>
+
+    <!-- اسکریپت‌ها -->
+    <script type="module" src="js/app.js"></script>
+</body>
+</html>
